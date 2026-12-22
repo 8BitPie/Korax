@@ -306,7 +306,7 @@
 		(descr "Tactile switch, 6x6 mm, H4.3 mm, gullwing terminals, https://www.ckswitches.com/media/1471/pts645.pdf")
 		(tags "SPST Button Switch CK C&K")
 		(property "Reference" "SW3"
-			(at 0 -4.05 0)
+			(at 0.020575 -0.063226 0)
 			(layer "F.SilkS")
 			(uuid "0b984c05-a0e7-4173-a497-ff186e42490e")
 			(effects
