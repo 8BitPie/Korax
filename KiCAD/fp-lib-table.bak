@@ -1,0 +1,6 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "JLCImport") (type "KiCad") (uri "${KIPRJMOD}/JLCImport.pretty") (options "") (descr ""))
+	(lib (name "Encoder") (type "KiCad") (uri "${KIPRJMOD}/Custom Lib/Encoder.pretty") (options "") (descr ""))
+	(lib (name "Encoder") (type "KiCad") (uri "${KIPRJMOD}/Custom Lib/Encoder.pretty") (options "") (descr ""))
+)
