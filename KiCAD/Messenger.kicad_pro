@@ -548,7 +548,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "../",
+      "plot": "/home/home/Desktop/gerber/",
       "specctra_dsn": "",
       "step": "Messenger.step",
       "vrml": ""
