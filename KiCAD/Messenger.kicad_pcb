@@ -91,7 +91,7 @@
 		(filling no)
 		(zone_defaults)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_55555555_5757f5ff)
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions no)
@@ -5576,7 +5576,7 @@
 		(pad "19" thru_hole circle
 			(at -0.14 -0.75 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "B.Mask")
 			(remove_unused_layers no)
@@ -5589,7 +5589,7 @@
 		(pad "19" thru_hole circle
 			(at -0.14 0.35 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "B.Mask")
 			(remove_unused_layers no)
@@ -5602,7 +5602,7 @@
 		(pad "19" thru_hole circle
 			(at 0.41 -1.3 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "B.Mask")
 			(remove_unused_layers no)
@@ -5615,7 +5615,7 @@
 		(pad "19" thru_hole circle
 			(at 0.41 -0.2 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "B.Mask")
 			(remove_unused_layers no)
@@ -5628,7 +5628,7 @@
 		(pad "19" thru_hole circle
 			(at 0.41 0.9 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "B.Mask")
 			(remove_unused_layers no)
@@ -5641,7 +5641,7 @@
 		(pad "19" thru_hole circle
 			(at 0.96 -0.75 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "B.Mask")
 			(remove_unused_layers no)
@@ -5665,7 +5665,7 @@
 		(pad "19" thru_hole circle
 			(at 0.96 0.35 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "B.Mask")
 			(remove_unused_layers no)
@@ -5678,7 +5678,7 @@
 		(pad "19" thru_hole circle
 			(at 1.51 -1.3 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "B.Mask")
 			(remove_unused_layers no)
@@ -5691,7 +5691,7 @@
 		(pad "19" thru_hole circle
 			(at 1.51 -0.2 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "B.Mask")
 			(remove_unused_layers no)
@@ -5704,7 +5704,7 @@
 		(pad "19" thru_hole circle
 			(at 1.51 0.9 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "B.Mask")
 			(remove_unused_layers no)
@@ -5717,7 +5717,7 @@
 		(pad "19" thru_hole circle
 			(at 2.06 -0.75 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "B.Mask")
 			(remove_unused_layers no)
@@ -5730,7 +5730,7 @@
 		(pad "19" thru_hole circle
 			(at 2.06 0.35 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "B.Mask")
 			(remove_unused_layers no)
@@ -12582,7 +12582,7 @@
 		(pad "9" thru_hole circle
 			(at -0.7 -1.2)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -12594,7 +12594,7 @@
 		(pad "9" thru_hole circle
 			(at -0.7 0)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -12606,7 +12606,7 @@
 		(pad "9" thru_hole circle
 			(at -0.7 1.2)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -12640,7 +12640,7 @@
 		(pad "9" thru_hole circle
 			(at 0.7 -1.2)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -12652,7 +12652,7 @@
 		(pad "9" thru_hole circle
 			(at 0.7 0)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -12664,7 +12664,7 @@
 		(pad "9" thru_hole circle
 			(at 0.7 1.2)
 			(size 0.5 0.5)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu")
 			(remove_unused_layers no)
@@ -18336,12 +18336,12 @@
 		(uuid "f523a7dd-c881-403c-8879-aae2434e3465")
 	)
 	(segment
-		(start 150.470077 64.529923)
-		(end 150.5 64.5)
+		(start 149.081668 64.543267)
+		(end 149.095012 64.529923)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "Net-(D5-A)")
-		(uuid "0f702bc7-daf9-4ea3-a77d-90b13121a5ea")
+		(uuid "6b70f720-0849-4144-8c49-2f28d2aabd49")
 	)
 	(segment
 		(start 149.095012 64.529923)
@@ -18349,15 +18349,15 @@
 		(width 0.3)
 		(layer "F.Cu")
 		(net "Net-(D5-A)")
-		(uuid "528e537a-320a-44f5-84a3-91d8f8d2ef7f")
+		(uuid "7dbe2886-7377-413f-aa2a-496eb39b7408")
 	)
 	(segment
-		(start 149.081668 64.543267)
-		(end 149.095012 64.529923)
+		(start 150.470077 64.529923)
+		(end 150.5 64.5)
 		(width 0.3)
 		(layer "F.Cu")
 		(net "Net-(D5-A)")
-		(uuid "5983adb8-32b8-470e-95ee-443137a5af6c")
+		(uuid "f3aed416-8340-438e-8f3c-7c9a5e3a22c3")
 	)
 	(via
 		(at 149.081668 64.543267)
@@ -18367,13 +18367,13 @@
 		(net "Net-(D5-A)")
 		(uuid "1e6cf58b-83d2-4f29-a1b8-b21075b3bd99")
 	)
-	(via
-		(at 149.081668 64.543267)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
+	(segment
+		(start 149.081668 64.543267)
+		(end 149.081514 64.543421)
+		(width 0.3)
+		(layer "B.Cu")
 		(net "Net-(D5-A)")
-		(uuid "e84c8e35-c6e1-4bc7-83ae-bdc4e09cf8af")
+		(uuid "45f2fc22-5238-4128-b8c7-eafd29ec7633")
 	)
 	(segment
 		(start 149.068324 64.529923)
@@ -18381,15 +18381,7 @@
 		(width 0.3)
 		(layer "B.Cu")
 		(net "Net-(D5-A)")
-		(uuid "00b4511d-16a3-4b1e-9f1b-dc0314eeb122")
-	)
-	(segment
-		(start 149.081668 64.543267)
-		(end 149.081514 64.543421)
-		(width 0.3)
-		(layer "B.Cu")
-		(net "Net-(D5-A)")
-		(uuid "e9b975ef-3182-4e64-a80e-505de63dd72b")
+		(uuid "574b4cf6-26fe-4341-9848-49eb2ee250aa")
 	)
 	(segment
 		(start 149.081514 64.543421)
@@ -18397,7 +18389,7 @@
 		(width 0.3)
 		(layer "B.Cu")
 		(net "Net-(D5-A)")
-		(uuid "fff7efde-23f5-474d-8e1f-f63358f61630")
+		(uuid "ffc0f075-2f66-4393-ae23-5ef6d1be5a05")
 	)
 	(segment
 		(start 113.518114 64.676017)
@@ -19456,6 +19448,22 @@
 		(uuid "ddf08199-1764-4044-aacb-61bb9160e61a")
 	)
 	(segment
+		(start 124.615588 74.867722)
+		(end 124.615588 72.379453)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "piezo_out")
+		(uuid "e6505f0c-2cb8-4722-8d3a-6e0957d21852")
+	)
+	(segment
+		(start 124.615588 72.379453)
+		(end 125.121774 71.873267)
+		(width 0.5)
+		(layer "B.Cu")
+		(net "piezo_out")
+		(uuid "e7f1f1f9-03f5-4f7d-8d8b-da3935a3412d")
+	)
+	(segment
 		(start 133.069837 120.882091)
 		(end 133.25996 120.691968)
 		(width 0.3)
@@ -19910,22 +19918,6 @@
 		(layer "B.Cu")
 		(net "Net-(J1-CC2)")
 		(uuid "9dbe872e-095f-4f9b-bbf1-3bd299d68eae")
-	)
-	(segment
-		(start 124.615588 74.867722)
-		(end 124.615588 72.379453)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "piezo_out")
-		(uuid "e6505f0c-2cb8-4722-8d3a-6e0957d21852")
-	)
-	(segment
-		(start 124.615588 72.379453)
-		(end 125.121774 71.873267)
-		(width 0.5)
-		(layer "B.Cu")
-		(net "piezo_out")
-		(uuid "e7f1f1f9-03f5-4f7d-8d8b-da3935a3412d")
 	)
 	(zone
 		(net "GND")
